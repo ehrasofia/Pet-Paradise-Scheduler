@@ -40,6 +40,7 @@ class UI {
       this.render();
     });
 
+    
     this.el("algorithm").addEventListener("change", () => {
       this.pause();
       this.kernel.algorithm = this.el("algorithm").value;
