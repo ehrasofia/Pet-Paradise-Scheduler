@@ -13,6 +13,7 @@ class UI {
   el(id) {
     return document.getElementById(id);
   }
+  
 
   esc(value) {
     return String(value ?? "").replace(/[&<>"']/g, c => ({
